@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_hbb/models/platform_model.dart';
 
 // Bump when the text changes so every user accepts the new version.
-const String kLgpdTermsVersion = '1';
+const String kLgpdTermsVersion = '2';
 const String kLgpdAcceptedOption = 'confialtiva-lgpd-accepted';
 
 const String _kLgpdTermsText = '''
@@ -20,10 +20,10 @@ Durante o uso podem ser tratados: identificador do dispositivo (ID), nome do com
 O tratamento é realizado para a execução de contrato ou de procedimentos preliminares a ele (art. 7º, V), para o cumprimento de obrigação legal ou regulatória (art. 7º, II) e para o legítimo interesse de manutenção da segurança e do suporte (art. 7º, IX), sempre limitado ao necessário.
 
 4. Consentimento a cada acesso
-Nenhuma sessão remota é iniciada sem a sua aprovação. A cada pedido de conexão você verá quem está solicitando o acesso e poderá aceitar ou recusar. Você pode encerrar a sessão a qualquer momento.
+Nenhuma sessão remota é iniciada sem a sua autorização, dada de uma destas formas: informando ao técnico a senha de acesso único exibida nesta tela (ela muda automaticamente após cada uso) ou aceitando o pedido de conexão que aparece na tela. Durante a sessão, uma janela indica que o computador está sendo acessado e você pode encerrá-la a qualquer momento.
 
 5. Gravação e registros
-As sessões não são gravadas sem aviso prévio. Registros de acesso (quem acessou, quando e por quanto tempo) são mantidos para fins de auditoria e segurança pelo prazo de [PRAZO DE RETENÇÃO] e depois eliminados.
+As sessões não são gravadas sem aviso prévio. Registros de acesso (quem acessou, quando e por quanto tempo) são mantidos para fins de auditoria e segurança pelo prazo de 6 (seis) meses, conforme o art. 15 da Lei nº 12.965/2014 (Marco Civil da Internet), e depois eliminados.
 
 6. Compartilhamento
 Os dados não são vendidos nem compartilhados com terceiros, exceto quando exigido por lei ou com prestadores necessários à operação do serviço, sob dever de confidencialidade.
@@ -32,10 +32,10 @@ Os dados não são vendidos nem compartilhados com terceiros, exceto quando exig
 As conexões são criptografadas de ponta a ponta. Recomendamos fechar documentos e janelas com informações pessoais que não sejam necessárias ao atendimento.
 
 8. Seus direitos
-Você pode solicitar confirmação, acesso, correção, anonimização, portabilidade, eliminação de dados e informações sobre compartilhamento, além de revogar este consentimento, pelo contato do Encarregado (DPO): [NOME DO ENCARREGADO] - [E-MAIL DO ENCARREGADO].
+Você pode solicitar confirmação, acesso, correção, anonimização, portabilidade, eliminação de dados e informações sobre compartilhamento, além de revogar este consentimento, pelo contato do Encarregado pelo Tratamento de Dados Pessoais (DPO) da Confialtiva: lgpd@confialtiva.com.br.
 
 9. Controlador
-[RAZÃO SOCIAL DA CONFIALTIVA] - CNPJ [CNPJ] - [ENDEREÇO].
+CONFIALTIVA CONSULTORES ASSOCIADOS LTDA - S/S - CNPJ 05.314.926/0001-75.
 
 Ao clicar em "Aceito", você declara que leu e concorda com este termo.
 ''';
